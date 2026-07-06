@@ -1,5 +1,7 @@
 # Pipeline Automatizado de Predicción de Precios de Coches
 
+![CI](https://github.com/JaviDeMiguel/car-price-pipeline/actions/workflows/ci.yml/badge.svg)
+
 Pipeline de Data/ML con CI/CD que predice el **precio de un coche** a partir de sus
 características (potencia, tamaño, marca, tipo de combustible...).
 
